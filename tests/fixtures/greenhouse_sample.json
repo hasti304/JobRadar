@@ -1,0 +1,50 @@
+{
+  "jobs": [
+    {
+      "id": 8945798002,
+      "title": "Account Executive, Media & Entertainment",
+      "absolute_url": "https://job-boards.greenhouse.io/discord/jobs/8945798002",
+      "location": {
+        "name": "Los Angeles Metropolitan Area or New York City Metropolitan Area"
+      },
+      "updated_at": "2026-12-08T14:53:31-05:00",
+      "metadata": [
+        {
+          "id": 4105571002,
+          "name": "Featured on Website",
+          "value": [],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 96196709002,
+          "name": "Careers Site Department",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ]
+    },
+    {
+      "id": 8927168002,
+      "title": "Account Executive, Mobile Gaming & Apps",
+      "absolute_url": "https://job-boards.greenhouse.io/discord/jobs/8927168002",
+      "location": {
+        "name": "San Francisco Bay Area, Los Angeles"
+      },
+      "updated_at": "2026-12-08T14:53:31-05:00",
+      "metadata": [
+        {
+          "id": 4105571002,
+          "name": "Featured on Website",
+          "value": [],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 96196709002,
+          "name": "Careers Site Department",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# Skill list + aliases (Week 2 will use this for extraction).
+# Stub for Week 1 scaffold only.
+skills:
+  - name: Python
+    aliases: [python3, py]
+  - name: SQL
+    aliases: []
+  - name: PostgreSQL
+    aliases: [Postgres, PostgresSQL]
+  - name: AWS
+    aliases: [Amazon Web Services]
+  - name: Docker
+    aliases: []
+  - name: Kubernetes
+    aliases: [k8s]
+  - name: Spark
+    aliases: [Apache Spark, PySpark]
+  - name: Airflow
+    aliases: [Apache Airflow]
+  - name: dbt
+    aliases: []
+  - name: Terraform
+    aliases: []

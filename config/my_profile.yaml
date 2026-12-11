@@ -1,0 +1,17 @@
+# Personal skill profile for the My Match dashboard page (Week 3+).
+# Stub for Week 1 scaffold only.
+name: Your Name
+target_roles:
+  - Data Engineer
+  - Software Engineer
+skills:
+  - Python
+  - SQL
+  - PostgreSQL
+  - AWS
+  - Docker
+preferred_locations:
+  - Remote
+  - Michigan
+  - Midwest
+hide_no_sponsorship: true

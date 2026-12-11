@@ -1,0 +1,68 @@
+# Companies to extract. board_token is the ATS public board slug.
+# Verified against live public APIs (Greenhouse / Lever / Ashby) for Week 1.
+companies:
+  # --- Greenhouse ---
+  - name: Stripe
+    ats: greenhouse
+    board_token: stripe
+  - name: Airbnb
+    ats: greenhouse
+    board_token: airbnb
+  - name: Cloudflare
+    ats: greenhouse
+    board_token: cloudflare
+  - name: Datadog
+    ats: greenhouse
+    board_token: datadog
+  - name: Anthropic
+    ats: greenhouse
+    board_token: anthropic
+  - name: Block
+    ats: greenhouse
+    board_token: block
+  - name: Figma
+    ats: greenhouse
+    board_token: figma
+  - name: Lyft
+    ats: greenhouse
+    board_token: lyft
+  - name: Reddit
+    ats: greenhouse
+    board_token: reddit
+  - name: Okta
+    ats: greenhouse
+    board_token: okta
+  - name: Elastic
+    ats: greenhouse
+    board_token: elastic
+  - name: MongoDB
+    ats: greenhouse
+    board_token: mongodb
+
+  # --- Lever ---
+  - name: Palantir
+    ats: lever
+    board_token: palantir
+  - name: Wealthfront
+    ats: lever
+    board_token: wealthfront
+  - name: ActiveCampaign
+    ats: lever
+    board_token: activecampaign
+
+  # --- Ashby ---
+  - name: Notion
+    ats: ashby
+    board_token: notion
+  - name: Linear
+    ats: ashby
+    board_token: linear
+  - name: OpenAI
+    ats: ashby
+    board_token: openai
+  - name: Ramp
+    ats: ashby
+    board_token: ramp
+  - name: Perplexity
+    ats: ashby
+    board_token: perplexity
